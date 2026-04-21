@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+check out https://haakony.no/about/
 <!--
 **haakony/haakony** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
